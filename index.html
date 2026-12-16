@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>R A Construction | Builders & Civil Engineers — Vasco Da Gama, Goa</title>
-  <meta name="description" content="R A Construction — Quality residential, commercial, and turnkey civil engineering projects in Goa. GSTIN: 30AJPPY2630J1ZZ | TCP Reg. No: ER/0036/2026." />
+  <meta name="description" content="R A Construction — Led by Er. Rajkumar Yadav (B.E. Civil Engineering, Goa College of Engineering). Quality residential, commercial, and turnkey civil engineering projects in Goa. GSTIN: 30AJPPY2630J1ZZ | TCP Reg. No: ER/0036/2026." />
   <link rel="icon" type="image/png" href="./logo.png" />
   <style>
     :root {
@@ -213,6 +213,15 @@
       box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
     }
 
+    .project-img {
+      width: 100%;
+      height: 240px;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      background: #e2e8f0;
+    }
+
     .card-body {
       padding: 1.5rem;
     }
@@ -237,6 +246,55 @@
       border-radius: 4px;
       margin-bottom: 0.6rem;
       text-transform: uppercase;
+    }
+
+    /* Leadership / About Split */
+    .about-profile {
+      display: grid;
+      grid-template-columns: 280px 1fr;
+      gap: 2.5rem;
+      align-items: center;
+      background: var(--bg-light);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 2rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .about-profile img {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+      object-position: top center;
+      border-radius: 8px;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+    }
+
+    .about-profile h3 {
+      font-size: 1.6rem;
+      color: var(--primary);
+      margin-bottom: 0.25rem;
+    }
+
+    .about-profile .role {
+      color: var(--accent-dark);
+      font-weight: 700;
+      font-size: 0.92rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 0.35rem;
+    }
+
+    .about-profile .education {
+      color: var(--primary);
+      font-weight: 600;
+      font-size: 0.95rem;
+      margin-bottom: 1rem;
+    }
+
+    .about-profile p {
+      color: var(--text-muted);
+      margin-bottom: 0.85rem;
     }
 
     /* Contact Box */
@@ -287,6 +345,17 @@
       color: #64748b;
     }
 
+    @media (max-width: 768px) {
+      .about-profile {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+      .about-profile img {
+        max-width: 280px;
+        margin: 0 auto;
+      }
+    }
+
     @media (max-width: 640px) {
       header {
         flex-direction: column;
@@ -313,7 +382,7 @@
     <nav>
       <a href="#services">Services</a>
       <a href="#projects">Projects</a>
-      <a href="#about">About</a>
+      <a href="#about">Leadership</a>
       <a href="#contact">Contact</a>
     </nav>
   </header>
@@ -322,8 +391,8 @@
   <div class="hero">
     <div class="hero-content">
       <h1>Building Strong Foundations & Modern Spaces</h1>
-      <p>End-to-end residential, commercial, and turnkey civil construction delivered on schedule with uncompromised structural quality.</p>
-      <a href="#projects" class="btn">View Our Projects</a>
+      <p>End-to-end residential, commercial, and turnkey civil construction across Goa delivered on schedule with uncompromised structural quality.</p>
+      <a href="#projects" class="btn">View Site Work</a>
       <a href="#contact" class="btn btn-outline">Request a Quote</a>
     </div>
   </div>
@@ -343,8 +412,8 @@
       <p>On-Time Handover</p>
     </div>
     <div class="stat-item">
-      <h3>ISO</h3>
-      <p>Safety & Quality Standards</p>
+      <h3>Goa</h3>
+      <p>TCP Registered Engineers</p>
     </div>
   </div>
 
@@ -352,7 +421,7 @@
   <section id="services">
     <div class="section-title">
       <h2>Our Core Services</h2>
-      <p>Comprehensive engineering and contracting solutions tailored to residential, commercial, and industrial needs.</p>
+      <p>Comprehensive engineering and contracting solutions tailored to residential, commercial, and site development needs.</p>
     </div>
     <div class="grid">
       <div class="card">
@@ -369,58 +438,73 @@
       </div>
       <div class="card">
         <div class="card-body">
-          <h3>Turnkey Contracting</h3>
-          <p>Single-point responsibility from architectural planning and structural RCC work to electrical, plumbing, and finishing.</p>
+          <h3>Demolition & Earthmoving</h3>
+          <p>Safe structural dismantling, site clearing, excavation, and debris haulage with heavy machinery and strict safety supervision.</p>
         </div>
       </div>
       <div class="card">
         <div class="card-body">
-          <h3>Renovation & Interiors</h3>
-          <p>Structural retrofitting, facade upgrades, and complete interior execution for existing residential and commercial properties.</p>
+          <h3>Turnkey & Renovation</h3>
+          <p>Single-point responsibility from architectural planning and structural RCC work to retrofitting and complete finishing.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Projects Portfolio -->
+  <!-- Projects & Site Execution Gallery -->
   <div class="section-bg" id="projects">
     <section class="section-inner">
       <div class="section-title">
-        <h2>Featured Projects</h2>
-        <p>A selection of recent residential, commercial, and infrastructure developments executed by our team.</p>
+        <h2>Projects & On-Site Execution</h2>
+        <p>Recent site clearing, structural dismantling, and civil preparation work executed by the R A Construction team in Goa.</p>
       </div>
       <div class="grid">
         <div class="card">
+          <img class="project-img" src="./12.jpg" alt="Structural Demolition and Site Clearing in Goa" />
           <div class="card-body">
-            <span class="tag">Residential</span>
-            <h3>Greenview Villa Complex</h3>
-            <p>4,500 sq. ft. modern RCC villa with sustainable rainwater harvesting and custom stonework.</p>
+            <span class="tag">Site Preparation</span>
+            <h3>Structural Dismantling & Clearing</h3>
+            <p>Controlled demolition of existing laterite masonry structures using heavy excavators with full perimeter safety care.</p>
           </div>
         </div>
         <div class="card">
+          <img class="project-img" src="./13.jpg" alt="Earthmoving and Plot Grading" />
           <div class="card-body">
-            <span class="tag">Commercial</span>
-            <h3>Apex Business Hub</h3>
-            <p>G+4 commercial office complex featuring structural glazing, basement parking, and fire-safety systems.</p>
+            <span class="tag">Earthworks</span>
+            <h3>Plot Grading & Foundation Prep</h3>
+            <p>Precision leveling, rubble sorting, and ground preparation to establish a clean, stable footprint for new RCC construction.</p>
           </div>
         </div>
         <div class="card">
+          <img class="project-img" src="./15.jpg" alt="Debris Removal and Tipper Haulage" />
           <div class="card-body">
-            <span class="tag">Industrial</span>
-            <h3>Metro Logistics Park</h3>
-            <p>25,000 sq. ft. pre-engineered steel warehouse with heavy-duty VDF industrial flooring.</p>
+            <span class="tag">Logistics</span>
+            <h3>Excavation & Debris Management</h3>
+            <p>Coordinated JCB excavation and tipper haulage for fast, compliant site clearance in tight residential neighborhoods.</p>
           </div>
         </div>
       </div>
     </section>
   </div>
 
-  <!-- About -->
+  <!-- Leadership & About -->
   <section id="about">
     <div class="section-title">
-      <h2>Why Choose R A Construction</h2>
-      <p>We combine transparent cost estimation, certified materials, and experienced site supervision on every build.</p>
+      <h2>Leadership & Engineering Excellence</h2>
+      <p>We combine formal civil engineering expertise, transparent cost estimation, and direct supervision on every site.</p>
     </div>
+
+    <div class="about-profile">
+      <img src="./14.jpg" alt="Mr. Rajkumar Yadav — Founder, R A Construction" />
+      <div>
+        <h3>Mr. Rajkumar Yadav</h3>
+        <div class="role">Founder & Principal Civil Engineer — R A Construction</div>
+        <div class="education">Bachelor of Engineering (B.E.) in Civil Engineering — Goa College of Engineering, Govt. of Goa</div>
+        <p>A graduate in Civil Engineering from Goa College of Engineering (Govt. of Goa), Mr. Rajkumar Yadav leads R A Construction with hands-on technical rigor across every stage of construction—from initial site demolition and earthworks to structural RCC framing and final handover.</p>
+        <p>Based in Vasco Da Gama, Goa, every project under his leadership is backed by Town & Country Planning (TCP) registration, transparent BOQ pricing, and strict on-site quality supervision.</p>
+      </div>
+    </div>
+
     <div class="grid">
       <div class="card">
         <div class="card-body">
@@ -436,7 +520,7 @@
       </div>
       <div class="card">
         <div class="card-body">
-          <h3>Dedicated Site Engineers</h3>
+          <h3>Dedicated Site Supervision</h3>
           <p>Daily progress tracking and strict adherence to structural drawings and safety protocols.</p>
         </div>
       </div>
@@ -448,7 +532,7 @@
     <div class="contact-grid">
       <div>
         <h3>Get In Touch</h3>
-        <p>Planning a new build or renovation? Reach out for a site visit and project estimate.</p>
+        <p>Planning a new build, site clearing, or renovation? Reach out for a site visit and project estimate.</p>
         <p><strong>Email:</strong> <a class="contact-link" href="mailto:rajky89@gmail.com">rajky89@gmail.com</a></p>
         <p><strong>Phone:</strong> <a class="contact-link" href="tel:+918796821524">+91 87968 21524</a></p>
         <div class="reg-badges">
