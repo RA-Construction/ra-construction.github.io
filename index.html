@@ -8,14 +8,17 @@
   <link rel="icon" type="image/png" href="./logo.png" />
   <style>
     :root {
-      --primary: #0f2342;      /* Deep architectural navy matching logo */
+      --primary: #0f2342;          /* Deep architectural navy matching logo */
       --primary-light: #1e3a5f;
-      --accent: #d97706;       /* Engineering amber */
+      --accent: #d97706;           /* Engineering amber */
       --accent-dark: #b45309;
       --whatsapp: #16a34a;
       --whatsapp-dark: #15803d;
-      --bg-light: #f8fafc;
-      --bg-subtle: #f1f5f9;
+      --bg-white: #ffffff;
+      --bg-projects: #fafaf9;      /* Warm stone tint for field gallery */
+      --bg-profile: #f1f5f9;       /* Cool slate tint for leadership card */
+      --bg-contact-card: #1e293b;
+      --bg-footer: #071120;
       --text-main: #0f172a;
       --text-muted: #475569;
       --border: #e2e8f0;
@@ -36,7 +39,7 @@
     }
 
     body {
-      background-color: var(--white);
+      background-color: var(--bg-white);
       -webkit-font-smoothing: antialiased;
     }
 
@@ -172,7 +175,7 @@
 
     /* House-in-Making Blueprint Animation Card */
     .house-build-card {
-      background: rgba(15, 23, 42, 0.78);
+      background: rgba(15, 23, 42, 0.8);
       border: 1px solid rgba(255, 255, 255, 0.14);
       border-radius: 14px;
       padding: 1.25rem 1.25rem 1rem;
@@ -356,21 +359,28 @@
       color: #cbd5e1;
     }
 
-    /* Sections */
+    /* Section Wrappers with Distinct Backgrounds */
+    .section-services {
+      background: var(--bg-white);
+    }
+
+    .section-projects {
+      background: var(--bg-projects);
+      border-top: 1px solid #e7e5e4;
+      border-bottom: 1px solid #e7e5e4;
+    }
+
+    .section-about {
+      background: var(--bg-white);
+    }
+
+    .section-contact {
+      background: var(--bg-profile);
+      border-top: 1px solid var(--border);
+    }
+
     section {
       padding: 5rem 5%;
-      max-width: 1200px;
-      margin: 0 auto;
-    }
-
-    .section-bg {
-      background: var(--bg-light);
-      max-width: 100%;
-      border-top: 1px solid var(--border);
-      border-bottom: 1px solid var(--border);
-    }
-
-    .section-inner {
       max-width: 1200px;
       margin: 0 auto;
     }
@@ -589,7 +599,7 @@
       grid-template-columns: 290px 1fr;
       gap: 2.75rem;
       align-items: center;
-      background: var(--bg-light);
+      background: var(--bg-profile);
       border: 1px solid var(--border);
       border-left: 5px solid var(--primary);
       border-radius: 12px;
@@ -646,7 +656,7 @@
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
       gap: 2.5rem;
-      background: linear-gradient(135deg, var(--primary), var(--primary-light));
+      background: linear-gradient(135deg, var(--bg-contact-card), var(--primary));
       color: var(--white);
       padding: 3rem;
       border-radius: 12px;
@@ -686,7 +696,7 @@
     }
 
     footer {
-      background: #091529;
+      background: var(--bg-footer);
       color: #94a3b8;
       text-align: center;
       padding: 1.75rem 5%;
@@ -877,39 +887,41 @@
   </div>
 
   <!-- Services -->
-  <section id="services">
-    <div class="section-title">
-      <span class="section-eyebrow">What We Do</span>
-      <h2>Our Core Engineering Services</h2>
-      <p>Comprehensive engineering and contracting solutions tailored to residential, commercial, and site development needs.</p>
-    </div>
-    <div class="grid">
-      <div class="card service-card">
-        <div class="card-body">
-          <h3>Residential Construction</h3>
-          <p>Custom homes, duplexes, and multi-story apartment buildings designed for durability, comfort, and modern aesthetics.</p>
+  <div class="section-services">
+    <section id="services">
+      <div class="section-title">
+        <span class="section-eyebrow">What We Do</span>
+        <h2>Our Core Engineering Services</h2>
+        <p>Comprehensive engineering and contracting solutions tailored to residential, commercial, and site development needs.</p>
+      </div>
+      <div class="grid">
+        <div class="card service-card">
+          <div class="card-body">
+            <h3>Residential Construction</h3>
+            <p>Custom homes, duplexes, and multi-story apartment buildings designed for durability, comfort, and modern aesthetics.</p>
+          </div>
+        </div>
+        <div class="card service-card">
+          <div class="card-body">
+            <h3>Commercial &amp; Industrial</h3>
+            <p>Office complexes, retail spaces, warehouses, and industrial sheds built with high-grade structural engineering.</p>
+          </div>
+        </div>
+        <div class="card service-card">
+          <div class="card-body">
+            <h3>Demolition &amp; Earthmoving</h3>
+            <p>Safe structural dismantling, site clearing, excavation, and debris haulage with heavy machinery and strict safety supervision.</p>
+          </div>
+        </div>
+        <div class="card service-card">
+          <div class="card-body">
+            <h3>Turnkey &amp; Renovation</h3>
+            <p>Single-point responsibility from architectural planning and structural RCC work to retrofitting and complete finishing.</p>
+          </div>
         </div>
       </div>
-      <div class="card service-card">
-        <div class="card-body">
-          <h3>Commercial &amp; Industrial</h3>
-          <p>Office complexes, retail spaces, warehouses, and industrial sheds built with high-grade structural engineering.</p>
-        </div>
-      </div>
-      <div class="card service-card">
-        <div class="card-body">
-          <h3>Demolition &amp; Earthmoving</h3>
-          <p>Safe structural dismantling, site clearing, excavation, and debris haulage with heavy machinery and strict safety supervision.</p>
-        </div>
-      </div>
-      <div class="card service-card">
-        <div class="card-body">
-          <h3>Turnkey &amp; Renovation</h3>
-          <p>Single-point responsibility from architectural planning and structural RCC work to retrofitting and complete finishing.</p>
-        </div>
-      </div>
-    </div>
-  </section>
+    </section>
+  </div>
 
   <!-- Live JCB Debris-Clearing Animation -->
   <div class="jcb-stage" aria-label="Animated JCB excavator clearing site debris">
@@ -990,8 +1002,8 @@
   </div>
 
   <!-- Projects & Site Execution Gallery -->
-  <div class="section-bg" id="projects">
-    <section class="section-inner">
+  <div class="section-projects">
+    <section id="projects">
       <div class="section-title">
         <span class="section-eyebrow">Field Portfolio</span>
         <h2>Projects &amp; On-Site Execution</h2>
@@ -1027,71 +1039,75 @@
   </div>
 
   <!-- Leadership & About -->
-  <section id="about">
-    <div class="section-title">
-      <span class="section-eyebrow">About The Firm</span>
-      <h2>Leadership &amp; Engineering Excellence</h2>
-      <p>Combining formal civil engineering expertise, transparent cost estimation, and direct supervision on every site.</p>
-    </div>
+  <div class="section-about">
+    <section id="about">
+      <div class="section-title">
+        <span class="section-eyebrow">About The Firm</span>
+        <h2>Leadership &amp; Engineering Excellence</h2>
+        <p>Combining formal civil engineering expertise, transparent cost estimation, and direct supervision on every site.</p>
+      </div>
 
-    <div class="about-profile">
-      <img src="./14.jpg" alt="Mr. Rajkumar Yadav — Founder, R A Construction" />
-      <div>
-        <h3>Mr. Rajkumar Yadav</h3>
-        <div class="role">Founder &amp; Principal Civil Engineer &mdash; R A Construction</div>
-        <div class="education">Bachelor of Engineering (B.E.) in Civil Engineering &mdash; Goa College of Engineering, Govt. of Goa</div>
-        <p>With over 5 years of hands-on civil engineering and contracting experience and 15+ completed projects across Goa, Mr. Rajkumar Yadav leads R A Construction with technical rigor across every phase—from initial site demolition and earthworks to structural RCC framing and final handover.</p>
-        <p>Based in Vasco Da Gama, Goa, every project under his supervision is backed by Town and Country Planning, Govt. of Goa registration, transparent BOQ pricing, and strict on-site quality control.</p>
+      <div class="about-profile">
+        <img src="./14.jpg" alt="Mr. Rajkumar Yadav — Founder, R A Construction" />
+        <div>
+          <h3>Mr. Rajkumar Yadav</h3>
+          <div class="role">Founder &amp; Principal Civil Engineer &mdash; R A Construction</div>
+          <div class="education">Bachelor of Engineering (B.E.) in Civil Engineering &mdash; Goa College of Engineering, Govt. of Goa</div>
+          <p>With over 5 years of hands-on civil engineering and contracting experience and 15+ completed projects across Goa, Mr. Rajkumar Yadav leads R A Construction with technical rigor across every phase—from initial site demolition and earthworks to structural RCC framing and final handover.</p>
+          <p>Based in Vasco Da Gama, Goa, every project under his supervision is backed by Town and Country Planning, Govt. of Goa registration, transparent BOQ pricing, and strict on-site quality control.</p>
+        </div>
       </div>
-    </div>
 
-    <div class="grid">
-      <div class="card service-card">
-        <div class="card-body">
-          <h3>Transparent BOQ Billing</h3>
-          <p>Detailed Bill of Quantities and milestone-based payment schedules with clear specifications and zero hidden costs.</p>
+      <div class="grid">
+        <div class="card service-card">
+          <div class="card-body">
+            <h3>Transparent BOQ Billing</h3>
+            <p>Detailed Bill of Quantities and milestone-based payment schedules with clear specifications and zero hidden costs.</p>
+          </div>
+        </div>
+        <div class="card service-card">
+          <div class="card-body">
+            <h3>Quality Material Assurance</h3>
+            <p>Strict verification of structural steel, cement, concrete grades, and finishing materials at every construction stage.</p>
+          </div>
+        </div>
+        <div class="card service-card">
+          <div class="card-body">
+            <h3>Direct Engineer Supervision</h3>
+            <p>Daily site monitoring and strict adherence to structural drawings, local bylaws, and safety protocols.</p>
+          </div>
         </div>
       </div>
-      <div class="card service-card">
-        <div class="card-body">
-          <h3>Quality Material Assurance</h3>
-          <p>Strict verification of structural steel, cement, concrete grades, and finishing materials at every construction stage.</p>
-        </div>
-      </div>
-      <div class="card service-card">
-        <div class="card-body">
-          <h3>Direct Engineer Supervision</h3>
-          <p>Daily site monitoring and strict adherence to structural drawings, local bylaws, and safety protocols.</p>
-        </div>
-      </div>
-    </div>
-  </section>
+    </section>
+  </div>
 
   <!-- Contact -->
-  <section id="contact">
-    <div class="contact-grid">
-      <div>
-        <h3>Get In Touch</h3>
-        <p>Planning a new build, site clearing, or renovation? Reach out for a site visit and detailed project estimate.</p>
-        <p><strong>Phone / WhatsApp:</strong> <a class="contact-link" href="tel:+918796821524">+91 87968 21524</a></p>
-        <p><strong>Email:</strong> <a class="contact-link" href="mailto:rajky89@gmail.com">rajky89@gmail.com</a></p>
-        <div class="reg-badges">
-          <p><strong>GSTIN:</strong> 30AJPPY2630J1ZZ</p>
-          <p><strong>Reg. No.:</strong> ER/0036/2026 (Town and Country Planning, Govt. of Goa)</p>
+  <div class="section-contact">
+    <section id="contact">
+      <div class="contact-grid">
+        <div>
+          <h3>Get In Touch</h3>
+          <p>Planning a new build, site clearing, or renovation? Reach out for a site visit and detailed project estimate.</p>
+          <p><strong>Phone / WhatsApp:</strong> <a class="contact-link" href="tel:+918796821524">+91 87968 21524</a></p>
+          <p><strong>Email:</strong> <a class="contact-link" href="mailto:rajky89@gmail.com">rajky89@gmail.com</a></p>
+          <div class="reg-badges">
+            <p><strong>GSTIN:</strong> 30AJPPY2630J1ZZ</p>
+            <p><strong>Reg. No.:</strong> ER/0036/2026 (Town and Country Planning, Govt. of Goa)</p>
+          </div>
+        </div>
+        <div>
+          <h3>Office Location</h3>
+          <p><strong>R A Construction &amp; Engineers</strong></p>
+          <p>F/1, B/1 Damodar Omkar Apartments, Bhute Bhat, Mesta Wada, Vasco Da Gama, Goa - 403802</p>
+          <p><strong>Hours:</strong> Mon &ndash; Sat, 9:30 AM &ndash; 6:30 PM</p>
+          <div class="contact-actions">
+            <a href="https://wa.me/918796821524?text=Hello%20R%20A%20Construction%2C%20I%20would%20like%20to%20inquire%20about%20a%20construction%20project." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">WhatsApp Inquiry</a>
+            <a href="mailto:rajky89@gmail.com?subject=Project%20Inquiry%20-%20R%20A%20Construction" class="btn">Send Email</a>
+          </div>
         </div>
       </div>
-      <div>
-        <h3>Office Location</h3>
-        <p><strong>R A Construction &amp; Engineers</strong></p>
-        <p>F/1, B/1 Damodar Omkar Apartments, Bhute Bhat, Mesta Wada, Vasco Da Gama, Goa - 403802</p>
-        <p><strong>Hours:</strong> Mon &ndash; Sat, 9:30 AM &ndash; 6:30 PM</p>
-        <div class="contact-actions">
-          <a href="https://wa.me/918796821524?text=Hello%20R%20A%20Construction%2C%20I%20would%20like%20to%20inquire%20about%20a%20construction%20project." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">WhatsApp Inquiry</a>
-          <a href="mailto:rajky89@gmail.com?subject=Project%20Inquiry%20-%20R%20A%20Construction" class="btn">Send Email</a>
-        </div>
-      </div>
-    </div>
-  </section>
+    </section>
+  </div>
 
   <!-- Footer -->
   <footer>
