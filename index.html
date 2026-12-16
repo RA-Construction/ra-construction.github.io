@@ -11,6 +11,8 @@
       --primary: #1e293b;      /* Deep slate */
       --accent: #d97706;       /* Construction amber */
       --accent-dark: #b45309;
+      --whatsapp: #16a34a;     /* WhatsApp green */
+      --whatsapp-dark: #15803d;
       --bg-light: #f8fafc;
       --text-main: #0f172a;
       --text-muted: #475569;
@@ -112,11 +114,18 @@
       margin-bottom: 2rem;
     }
 
+    .btn-group {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.75rem;
+    }
+
     .btn {
       display: inline-block;
       background: var(--accent);
       color: var(--white);
-      padding: 0.85rem 1.75rem;
+      padding: 0.85rem 1.65rem;
       border-radius: 6px;
       text-decoration: none;
       font-weight: 600;
@@ -127,10 +136,18 @@
       background: var(--accent-dark);
     }
 
+    .btn-whatsapp {
+      background: var(--whatsapp);
+      color: var(--white);
+    }
+
+    .btn-whatsapp:hover {
+      background: var(--whatsapp-dark);
+    }
+
     .btn-outline {
       background: transparent;
       border: 2px solid var(--white);
-      margin-left: 0.75rem;
     }
 
     .btn-outline:hover {
@@ -323,6 +340,13 @@
       text-decoration: underline;
     }
 
+    .contact-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-top: 1.25rem;
+    }
+
     .reg-badges {
       margin-top: 1rem;
       padding-top: 0.75rem;
@@ -364,10 +388,6 @@
       nav a {
         margin: 0 0.75rem;
       }
-      .btn-outline {
-        margin-left: 0;
-        margin-top: 0.75rem;
-      }
     }
   </style>
 </head>
@@ -392,8 +412,11 @@
     <div class="hero-content">
       <h1>Building Strong Foundations & Modern Spaces</h1>
       <p>End-to-end residential, commercial, and turnkey civil construction across Goa delivered on schedule with uncompromised structural quality.</p>
-      <a href="#projects" class="btn">View Site Work</a>
-      <a href="#contact" class="btn btn-outline">Request a Quote</a>
+      <div class="btn-group">
+        <a href="https://wa.me/918796821524?text=Hello%20R%20A%20Construction%2C%20I%20would%20like%20to%20inquire%20about%20a%20construction%20project." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">Chat on WhatsApp</a>
+        <a href="#projects" class="btn">View Site Work</a>
+        <a href="#contact" class="btn btn-outline">Contact Us</a>
+      </div>
     </div>
   </div>
 
@@ -533,8 +556,8 @@
       <div>
         <h3>Get In Touch</h3>
         <p>Planning a new build, site clearing, or renovation? Reach out for a site visit and project estimate.</p>
+        <p><strong>Phone / WhatsApp:</strong> <a class="contact-link" href="tel:+918796821524">+91 87968 21524</a></p>
         <p><strong>Email:</strong> <a class="contact-link" href="mailto:rajky89@gmail.com">rajky89@gmail.com</a></p>
-        <p><strong>Phone:</strong> <a class="contact-link" href="tel:+918796821524">+91 87968 21524</a></p>
         <div class="reg-badges">
           <p><strong>GSTIN:</strong> 30AJPPY2630J1ZZ</p>
           <p><strong>TCP Reg. No.:</strong> ER/0036/2026 (Govt. of Goa)</p>
@@ -545,8 +568,10 @@
         <p>R A Construction & Engineers</p>
         <p>F/1, B/1 Damodar Omkar Apartments, Bhute Bhat, Mesta Wada, Vasco Da Gama, Goa - 403802</p>
         <p><strong>Hours:</strong> Mon – Sat, 9:30 AM – 6:30 PM</p>
-        <br />
-        <a href="mailto:rajky89@gmail.com?subject=Project%20Inquiry%20-%20R%20A%20Construction" class="btn">Send Email Inquiry</a>
+        <div class="contact-actions">
+          <a href="https://wa.me/918796821524?text=Hello%20R%20A%20Construction%2C%20I%20would%20like%20to%20inquire%20about%20a%20construction%20project." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">WhatsApp Inquiry</a>
+          <a href="mailto:rajky89@gmail.com?subject=Project%20Inquiry%20-%20R%20A%20Construction" class="btn">Send Email</a>
+        </div>
       </div>
     </div>
   </section>
